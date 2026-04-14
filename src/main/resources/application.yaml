@@ -1,0 +1,26 @@
+﻿spring:
+  application:
+    name: restaurant
+  jackson:
+    time-zone: Asia/Kolkata
+  datasource:
+    url: jdbc:postgresql://localhost:5432/restaurant
+    username: postgres
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8080
+
+app:
+  cors:
+    allowed-origins: http://localhost:5173
+  jwt:
+    secret: superSecretKeyForJwtGeneration123456
+    expiration-ms: 3600000
